@@ -1,0 +1,10 @@
+{
+ "network": "studionet",
+ "chainId": 61999,
+ "contract": "0x3F56AAb00463a208919961AF4238aD110044315F",
+ "deployTx": "0x6cb001f4366961cd8b85e0ed3cec9c19ed90ab7a7ef3c44f5722b061815d6988",
+ "writeTx": "0x499c49322047e31571872f3c62595e95324af2bfd896448cc249c807450f1fd8",
+ "explorer": "https://explorer-studio.genlayer.com/address/0x3F56AAb00463a208919961AF4238aD110044315F",
+ "deployedAt": "2026-12-09T01:16:55.022Z",
+ "deployer": "0xA06d43CfDF6e93230b7a43C9D8ae2cE3dd511d77"
+}
